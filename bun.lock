@@ -5,7 +5,7 @@
     "": {
       "name": "slides",
       "dependencies": {
-        "@open-slide/core": "^2.4.1",
+        "@open-slide/core": "^2.6.0",
         "react": "^18.3.1",
         "react-dom": "^18.3.1",
       },
@@ -64,7 +64,7 @@
 
     "@nodelib/fs.walk": ["@nodelib/fs.walk@1.2.8", "", { "dependencies": { "@nodelib/fs.scandir": "2.1.5", "fastq": "^1.6.0" } }, "sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg=="],
 
-    "@open-slide/core": ["@open-slide/core@2.4.1", "", { "dependencies": { "@babel/parser": "^7.29.2", "@babel/types": "^7.29.0", "@base-ui/react": "1.9.0", "@dnd-kit/core": "^6.3.1", "@dnd-kit/sortable": "^10.0.0", "@dnd-kit/utilities": "^3.2.2", "@fontsource-variable/geist": "^5.3.0", "@tailwindcss/vite": "^4.3.3", "@vitejs/plugin-react": "^6.1.1", "chalk": "^6.0.1", "class-variance-authority": "^0.7.1", "clsx": "^2.1.1", "cmdk": "^1.1.1", "commander": "^15.0.0", "emoji-picker-react": "^5.1.4", "fast-glob": "^3.3.2", "fflate": "^0.8.3", "html-to-image": "^1.11.13", "lucide-react": "^1.25.0", "next-themes": "^0.4.6", "react": "^19.2.8", "react-dom": "^19.2.8", "react-image-crop": "^11.0.10", "react-router-dom": "^7.18.4", "sonner": "^2.0.7", "tailwind-merge": "^3.5.0", "tailwindcss": "^4.3.3", "tw-animate-css": "^1.4.0", "use-sync-external-store": "^1.7.0", "vite": "^8.3.7" }, "bin": { "open-slide": "bin.js" } }, "sha512-LWu3Ciu9ORrA12Enqc019tdcLnU0KeZuu5Vy1EflSfR+PviZxiO91S7qiV6au0dak62t6snqNW8rAXpfgvF/yg=="],
+    "@open-slide/core": ["@open-slide/core@2.6.0", "", { "dependencies": { "@babel/parser": "^7.29.2", "@babel/types": "^7.29.0", "@base-ui/react": "1.9.0", "@dnd-kit/core": "^6.3.1", "@dnd-kit/sortable": "^10.0.0", "@dnd-kit/utilities": "^3.2.2", "@fontsource-variable/geist": "^5.3.0", "@tailwindcss/vite": "^4.3.3", "@vitejs/plugin-react": "^6.1.1", "chalk": "^6.0.1", "class-variance-authority": "^0.7.1", "clsx": "^2.1.1", "cmdk": "^1.1.1", "commander": "^15.0.0", "emoji-picker-react": "^5.1.4", "fast-glob": "^3.3.2", "fflate": "^0.8.3", "html-to-image": "^1.11.13", "lucide-react": "^1.25.0", "next-themes": "^0.4.6", "react": "^19.2.8", "react-dom": "^19.2.8", "react-image-crop": "^11.0.10", "react-router-dom": "^7.18.4", "sonner": "^2.0.7", "tailwind-merge": "^3.5.0", "tailwindcss": "^4.3.3", "tw-animate-css": "^1.4.0", "use-sync-external-store": "^1.7.0", "vite": "^8.3.7" }, "bin": { "open-slide": "bin.js" } }, "sha512-pJkG8ZVfzwOrt2p/hTZKSHysFp8XCVdKXVjTzZfc9U8TGMTERw28vCLW73NSGDgoF41ihiRfiFj/YTGtMOHQnA=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.160.0", "", {}, "sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA=="],
 
